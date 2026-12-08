@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.env.local
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# User uploads (keep the folder, not the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
