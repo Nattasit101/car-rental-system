@@ -1,15 +1,26 @@
 # Team05
 # Car Rental System
 
-A full-stack car rental web application built by a team of 5 as a university project
-at Suranaree University of Technology.
+เว็บแอปพลิเคชันเช่ารถ พัฒนาโดยทีม 5 คน
+เป็นโปรเจกต์ในรายวิชา System Analysis and Design ENG23 3031       
+มหาวิทยาลัยเทคโนโลยีสุรนารี
+## Team
+
+| Name | Responsible subsystems |
+| --- | --- |
+| วรรณลักษณ์ ไชยเพ็ชร | ระบบการจัดการคลังรถและการจอง และ ระบบการจัดการข้อมูลลูกค้าและการตรวจสอบสิทธิ์ |
+| ณัฐสิทธิ์ มามั่น | ระบบจัดการการเคลมและประกันภัยรถยนต์ และ ระบบจัดการนโยบายราคาและโปรโมชั่น |
+| สายชล คำเพ็ง | ระบบจัดทำและแก้ไขสัญญาเช่ารถ และ ระบบบันทึกคำร้องขอปรับเปลี่ยน/ยกเลิกการจองและการอนุมัติ |
+| พัชรดลย์ โพธิ์ชัย | ระบบจัดการข้อมูลรถยนต์ และ ระบบบันทึกและตรวจสอบสภาพรถยนต์ |
+| ทิพย์สุคนธ์ ผ่อนกลาง | ระบบการเงินและรับชำระเงิน และ ระบบคืนรถและตรวจสภาพรถ |
 
 ## My contribution
 
-I developed two subsystems:
+ผมพัฒนา 2 ระบบย่อย ได้แก่
 
-- **Insurance and claims management** - <2-3 features, e.g. what a user or admin can do>
-- **Pricing policy and promotion management** - <2-3 features, e.g. how prices and discounts are defined and applied>
+- **ระบบจัดการการเคลมและประกันภัย** - ระบบจัดการการเคลมและประกันภัยรถยนต: สามารถบันทึกเหตุการณ์ และ แสดงรายการอุบัติเหตุที่
+บันทึกได้ และ เจ้าหน้าที่ประกันสามาถดูข้อมูลอุบัติเหตุและหลักฐาน กรมธรรม์ได้
+- **ระบบจัดการนโยบายราคาและโปรโมชั่น** - ระบบจัดกาโปรโมชัน: สามารถเพิ่มแก้ไข และ นำไปคำนวณหน้าชำระค่ามัดจำและจ่ายเงินได้
 
 ## Tech stack
 
@@ -60,12 +71,3 @@ npm run dev
 ```
 
 Open `http://localhost:5173`.
-
-## Team
-
-<name> - <their subsystem>, ... (6 members)
-
-## Notes
-
-This repository is a copy of the team's original project, published with the team's
-permission as a portfolio piece. Commit history is not included.
